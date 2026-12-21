@@ -3,6 +3,14 @@ general_settings:
   store_prompts_in_spend_logs: true
 
 
+credential_list:
+  - credential_name: DeepSeek
+    credential_info:
+      custom_llm_provider: deepseek
+    credential_values:
+      api_key: os.environ/DEEPSEEK_API_KEY
+
+
 mcp_servers:
   exa_search:
     alias: "exa_search"
